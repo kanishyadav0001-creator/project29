@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>JavaScript Error Handling and arrow function</h2>
+
+<p>This example demonstrates how to use <b>catch</b> to display an error.</p>
+
+<p id="result"></p>
+
+<script>
+product = (a, b) => a * b;
+
+try {
+    // This will fail because 'a' is not defined
+    document.getElementById("result").innerHTML = a; 
+}
+catch(err) {
+    // This prints "a is not defined"
+    document.getElementById("result").innerHTML = "<b>Error:</b> " + err.message;
+}
+finally {
+    // This always runs to show the process is done
+    console.log("The error handling test is complete.");
+}
+</script>
+</body>
+</html>
